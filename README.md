@@ -347,6 +347,7 @@
 | [2396-strictly-palindromic-number](https://github.com/Abhishek2846/LeetCode-Questions/tree/master/2396-strictly-palindromic-number) |
 | [2413-smallest-even-multiple](https://github.com/Abhishek2846/LeetCode-Questions/tree/master/2413-smallest-even-multiple) |
 | [2469-convert-the-temperature](https://github.com/Abhishek2846/LeetCode-Questions/tree/master/2469-convert-the-temperature) |
+| [2485-find-the-pivot-integer](https://github.com/Abhishek2846/LeetCode-Questions/tree/master/2485-find-the-pivot-integer) |
 | [2745-construct-the-longest-new-string](https://github.com/Abhishek2846/LeetCode-Questions/tree/master/2745-construct-the-longest-new-string) |
 | [2769-find-the-maximum-achievable-number](https://github.com/Abhishek2846/LeetCode-Questions/tree/master/2769-find-the-maximum-achievable-number) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/Abhishek2846/LeetCode-Questions/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
@@ -498,6 +499,7 @@
 | [1590-make-sum-divisible-by-p](https://github.com/Abhishek2846/LeetCode-Questions/tree/master/1590-make-sum-divisible-by-p) |
 | [1664-ways-to-make-a-fair-array](https://github.com/Abhishek2846/LeetCode-Questions/tree/master/1664-ways-to-make-a-fair-array) |
 | [1732-find-the-highest-altitude](https://github.com/Abhishek2846/LeetCode-Questions/tree/master/1732-find-the-highest-altitude) |
+| [2485-find-the-pivot-integer](https://github.com/Abhishek2846/LeetCode-Questions/tree/master/2485-find-the-pivot-integer) |
 | [3904-smallest-stable-index-ii](https://github.com/Abhishek2846/LeetCode-Questions/tree/master/3904-smallest-stable-index-ii) |
 ## Game Theory
 |  |
