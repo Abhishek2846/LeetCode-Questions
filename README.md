@@ -83,6 +83,7 @@
 | [2149-rearrange-array-elements-by-sign](https://github.com/Abhishek2846/LeetCode-Questions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2195-append-k-integers-with-minimal-sum](https://github.com/Abhishek2846/LeetCode-Questions/tree/master/2195-append-k-integers-with-minimal-sum) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/Abhishek2846/LeetCode-Questions/tree/master/2221-find-triangular-sum-of-an-array) |
+| [2256-minimum-average-difference](https://github.com/Abhishek2846/LeetCode-Questions/tree/master/2256-minimum-average-difference) |
 | [2326-spiral-matrix-iv](https://github.com/Abhishek2846/LeetCode-Questions/tree/master/2326-spiral-matrix-iv) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Abhishek2846/LeetCode-Questions/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2553-separate-the-digits-in-an-array](https://github.com/Abhishek2846/LeetCode-Questions/tree/master/2553-separate-the-digits-in-an-array) |
@@ -504,6 +505,7 @@
 | [1590-make-sum-divisible-by-p](https://github.com/Abhishek2846/LeetCode-Questions/tree/master/1590-make-sum-divisible-by-p) |
 | [1664-ways-to-make-a-fair-array](https://github.com/Abhishek2846/LeetCode-Questions/tree/master/1664-ways-to-make-a-fair-array) |
 | [1732-find-the-highest-altitude](https://github.com/Abhishek2846/LeetCode-Questions/tree/master/1732-find-the-highest-altitude) |
+| [2256-minimum-average-difference](https://github.com/Abhishek2846/LeetCode-Questions/tree/master/2256-minimum-average-difference) |
 | [2485-find-the-pivot-integer](https://github.com/Abhishek2846/LeetCode-Questions/tree/master/2485-find-the-pivot-integer) |
 | [3904-smallest-stable-index-ii](https://github.com/Abhishek2846/LeetCode-Questions/tree/master/3904-smallest-stable-index-ii) |
 ## Game Theory
