@@ -7,6 +7,7 @@
 | [0001-two-sum](https://github.com/Abhishek2846/LeetCode-Questions/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/Abhishek2846/LeetCode-Questions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0015-3sum](https://github.com/Abhishek2846/LeetCode-Questions/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/Abhishek2846/LeetCode-Questions/tree/master/0016-3sum-closest) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Abhishek2846/LeetCode-Questions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0041-first-missing-positive](https://github.com/Abhishek2846/LeetCode-Questions/tree/master/0041-first-missing-positive) |
 | [0046-permutations](https://github.com/Abhishek2846/LeetCode-Questions/tree/master/0046-permutations) |
@@ -180,6 +181,7 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Abhishek2846/LeetCode-Questions/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/Abhishek2846/LeetCode-Questions/tree/master/0016-3sum-closest) |
 | [0049-group-anagrams](https://github.com/Abhishek2846/LeetCode-Questions/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/Abhishek2846/LeetCode-Questions/tree/master/0075-sort-colors) |
 | [0147-insertion-sort-list](https://github.com/Abhishek2846/LeetCode-Questions/tree/master/0147-insertion-sort-list) |
@@ -498,6 +500,7 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Abhishek2846/LeetCode-Questions/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/Abhishek2846/LeetCode-Questions/tree/master/0016-3sum-closest) |
 | [0061-rotate-list](https://github.com/Abhishek2846/LeetCode-Questions/tree/master/0061-rotate-list) |
 | [0075-sort-colors](https://github.com/Abhishek2846/LeetCode-Questions/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Abhishek2846/LeetCode-Questions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
