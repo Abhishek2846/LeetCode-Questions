@@ -338,6 +338,7 @@
 | [3760-maximum-substrings-with-distinct-start](https://github.com/Abhishek2846/LeetCode-Questions/tree/master/3760-maximum-substrings-with-distinct-start) |
 | [3794-reverse-string-prefix](https://github.com/Abhishek2846/LeetCode-Questions/tree/master/3794-reverse-string-prefix) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Abhishek2846/LeetCode-Questions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Abhishek2846/LeetCode-Questions/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/Abhishek2846/LeetCode-Questions/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
 |  |
@@ -410,6 +411,7 @@
 | [3783-mirror-distance-of-an-integer](https://github.com/Abhishek2846/LeetCode-Questions/tree/master/3783-mirror-distance-of-an-integer) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Abhishek2846/LeetCode-Questions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3870-count-commas-in-range](https://github.com/Abhishek2846/LeetCode-Questions/tree/master/3870-count-commas-in-range) |
+| [3894-traffic-signal-color](https://github.com/Abhishek2846/LeetCode-Questions/tree/master/3894-traffic-signal-color) |
 | [3895-count-digit-appearances](https://github.com/Abhishek2846/LeetCode-Questions/tree/master/3895-count-digit-appearances) |
 | [3945-digit-frequency-score](https://github.com/Abhishek2846/LeetCode-Questions/tree/master/3945-digit-frequency-score) |
 ## Simulation
@@ -438,6 +440,7 @@
 | [3498-reverse-degree-of-a-string](https://github.com/Abhishek2846/LeetCode-Questions/tree/master/3498-reverse-degree-of-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/Abhishek2846/LeetCode-Questions/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Abhishek2846/LeetCode-Questions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3894-traffic-signal-color](https://github.com/Abhishek2846/LeetCode-Questions/tree/master/3894-traffic-signal-color) |
 | [3925-concatenate-array-with-reverse](https://github.com/Abhishek2846/LeetCode-Questions/tree/master/3925-concatenate-array-with-reverse) |
 ## Bit Manipulation
 |  |
